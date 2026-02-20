@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">API Rick and Morty by ornel P. Serpa</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">API Rick and Morty by ornel P. Serpa</string>
+    <string name="nav_header_subtitle">ornel.developer@gmail.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="character_image">Image description here</string>
+    <string name="error_loading_character">Error al cargar los detalles del personaje</string>
+</resources>
